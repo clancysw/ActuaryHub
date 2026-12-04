@@ -594,6 +594,7 @@ def about(state: State) -> Page:
     ]
     return make_page(state, content)
 
+set_website_style("sakura")
 
 # Start the website with two sample policies.
 start_server(State(
